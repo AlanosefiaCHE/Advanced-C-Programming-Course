@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CodeLite_Workspace Name="Advanced_C_Course" Database="" Version="10000">
+  <Project Name="Section5C1Challenge" Path="Section1C1Challenge/Section1C1Challenge.project" Active="No"/>
+  <Project Name="Section6C1Challenge" Path="Section6C1Challenge/Section6C1Challenge.project" Active="No"/>
+  <Project Name="Section6C2Challenge" Path="Section6C2Challenge/Section6C2Challenge.project" Active="No"/>
+  <Project Name="Section8C1Challenge" Path="Section7C1Challenge/Section7C1Challenge.project" Active="No"/>
+  <Project Name="Section8C2Challenge" Path="Section7C2Challenge/Section7C2Challenge.project" Active="No"/>
+  <Project Name="Section9C1Challenge" Path="Section9C1Challenge/Section9C1Challenge.project" Active="No"/>
+  <Project Name="Section10C1Challenge" Path="Section10C1Challenge/Section10C1Challenge.project" Active="No"/>
+  <Project Name="Section11C1Challenge" Path="Section11C1Challenge/Section11C1Challenge.project" Active="No"/>
+  <Project Name="Section12C1Challenge" Path="Section12C1Challenge/Section12C1Challenge.project" Active="No"/>
+  <Project Name="Section14C1Challenge" Path="Section13C1Challenge/Section13C1Challenge.project" Active="No"/>
+  <Project Name="Section16C1Challenge" Path="Section16C1Challenge/Section16C1Challenge.project" Active="No"/>
+  <Project Name="Section18C1Challenge" Path="Section16C2Challenge/Section16C2Challenge.project" Active="Yes"/>
+  <Project Name="Section16C2Challenge" Path="Section16C2Challenge/Section16C2Challenge.project" Active="No"/>
+  <Project Name="Section18C1Challenge" Path="Section18C1Challenge/Section18C1Challenge.project" Active="Yes"/>
+  <BuildMatrix>
+    <WorkspaceConfiguration Name="Debug">
+      <Environment/>
+      <Project Name="Section5C1Challenge" ConfigName="Debug"/>
+      <Project Name="Section6C1Challenge" ConfigName="Debug"/>
+      <Project Name="Section6C2Challenge" ConfigName="Debug"/>
+      <Project Name="Section8C1Challenge" ConfigName="Debug"/>
+      <Project Name="Section8C2Challenge" ConfigName="Debug"/>
+      <Project Name="Section9C1Challenge" ConfigName="Debug"/>
+      <Project Name="Section10C1Challenge" ConfigName="Debug"/>
+      <Project Name="Section11C1Challenge" ConfigName="Debug"/>
+      <Project Name="Section12C1Challenge" ConfigName="Debug"/>
+      <Project Name="Section14C1Challenge" ConfigName="Debug"/>
+      <Project Name="Section16C1Challenge" ConfigName="Debug"/>
+      <Project Name="Section18C1Challenge" ConfigName="Debug"/>
+      <Project Name="Section16C2Challenge" ConfigName="Debug"/>
+      <Project Name="Section18C1Challenge" ConfigName="Debug"/>
+    </WorkspaceConfiguration>
+    <WorkspaceConfiguration Name="Release">
+      <Environment/>
+      <Project Name="Section5C1Challenge" ConfigName="Release"/>
+      <Project Name="Section6C1Challenge" ConfigName="Release"/>
+      <Project Name="Section6C2Challenge" ConfigName="Release"/>
+      <Project Name="Section8C1Challenge" ConfigName="Release"/>
+      <Project Name="Section8C2Challenge" ConfigName="Release"/>
+      <Project Name="Section9C1Challenge" ConfigName="Release"/>
+      <Project Name="Section10C1Challenge" ConfigName="Release"/>
+      <Project Name="Section11C1Challenge" ConfigName="Release"/>
+      <Project Name="Section12C1Challenge" ConfigName="Release"/>
+      <Project Name="Section14C1Challenge" ConfigName="Release"/>
+      <Project Name="Section16C1Challenge" ConfigName="Release"/>
+      <Project Name="Section18C1Challenge" ConfigName="Release"/>
+      <Project Name="Section16C2Challenge" ConfigName="Release"/>
+      <Project Name="Section18C1Challenge" ConfigName="Release"/>
+    </WorkspaceConfiguration>
+  </BuildMatrix>
+</CodeLite_Workspace>
